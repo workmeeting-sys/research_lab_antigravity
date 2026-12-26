@@ -67,24 +67,29 @@ export const profile = {
     "더불어 LDA·NMF 토픽 모델링 등 비정형 텍스트 분석으로 MZ세대의 퇴사·경력 인식을 탐색하고, 자전적 내러티브 탐구를 통해 대학 교수자와 공공기관 리더가 경력 전환 과정에서 겪는 정체성 재구성을 심층적으로 연구하고 있습니다.",
   ],
   email: "jaeeunlee@joongbu.ac.kr",
-  office: "연구실 위치 (입력 예정)",
+  office: "",
   officeHours: "사전 이메일 예약 권장",
   phone: "",
   links: {
-    googleScholar: "https://scholar.google.com",
-    orcid: "https://orcid.org",
-    ssrn: "https://www.ssrn.com",
+    googleScholar: "",
+    orcid: "",
+    ssrn: "",
   },
   education: [
     {
-      period: "입력 예정",
-      degree: "박사 학위 (전공 입력 예정)",
-      institution: "출신 대학교 입력 예정",
+      period: "",
+      degree: "교육공학 박사",
+      institution: "",
     },
     {
-      period: "입력 예정",
-      degree: "석사 학위 (2025년 석사학위논문 기반 후속 연구 수행)",
-      institution: "출신 대학교 입력 예정",
+      period: "",
+      degree: "인공지능 공학석사",
+      institution: "",
+    },
+    {
+      period: "",
+      degree: "교육학 석사",
+      institution: "",
     },
   ] as EducationItem[],
   career: [
@@ -188,10 +193,10 @@ export const profile = {
     {
       code: "교양",
       level: "학부",
-      title: "AI 융합 진로 교과목",
-      semester: "개설 학기 (입력 예정)",
+      title: "AI 활용 기반의 진로, 창직, 자기계발 수업",
+      semester: "",
       description:
-        "TPACK 기반 교수설계와 ‘검증–반박–성찰’ 중심의 인간 개입(HITL) 스캐폴딩을 적용하여, 학생들이 생성형 AI를 비판적·주체적으로 활용하며 진로를 탐색하도록 설계한 교과목입니다.",
+        "TPACK 기반 교수설계와 ‘검증–반박–성찰’ 중심의 인간 개입(HITL) 스캐폴딩을 적용하여, 학생들이 생성형 AI를 비판적·주체적으로 활용하며 진로 설계, 창직, 자기계발 역량을 기르도록 구성한 수업입니다.",
     },
   ] satisfies Course[],
   news: [

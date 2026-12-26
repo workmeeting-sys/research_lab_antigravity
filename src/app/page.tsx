@@ -35,22 +35,26 @@ export default function Home() {
                 >
                   이메일 문의
                 </a>
-                <a
-                  href={profile.links.googleScholar}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center rounded-md border border-[#D8CEC0] bg-white px-4 py-2 text-xs font-medium text-[#44403C] transition-colors hover:border-[#7A2E26] hover:text-[#7A2E26]"
-                >
-                  Google Scholar ↗
-                </a>
-                <a
-                  href={profile.links.orcid}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center rounded-md border border-[#D8CEC0] bg-white px-4 py-2 text-xs font-medium text-[#44403C] transition-colors hover:border-[#7A2E26] hover:text-[#7A2E26]"
-                >
-                  ORCID ↗
-                </a>
+                {profile.links.googleScholar && (
+                  <a
+                    href={profile.links.googleScholar}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center rounded-md border border-[#D8CEC0] bg-white px-4 py-2 text-xs font-medium text-[#44403C] transition-colors hover:border-[#7A2E26] hover:text-[#7A2E26]"
+                  >
+                    Google Scholar ↗
+                  </a>
+                )}
+                {profile.links.orcid && (
+                  <a
+                    href={profile.links.orcid}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center rounded-md border border-[#D8CEC0] bg-white px-4 py-2 text-xs font-medium text-[#44403C] transition-colors hover:border-[#7A2E26] hover:text-[#7A2E26]"
+                  >
+                    ORCID ↗
+                  </a>
+                )}
                 <PrintButton />
               </div>
             </div>
@@ -70,12 +74,14 @@ export default function Home() {
                     {profile.affiliation}
                   </dd>
                 </div>
-                <div>
-                  <dt className="text-xs text-[#78716C]">연구실</dt>
-                  <dd className="mt-0.5 font-medium text-[#1C1917]">
-                    {profile.office}
-                  </dd>
-                </div>
+                {profile.office && (
+                  <div>
+                    <dt className="text-xs text-[#78716C]">연구실</dt>
+                    <dd className="mt-0.5 font-medium text-[#1C1917]">
+                      {profile.office}
+                    </dd>
+                  </div>
+                )}
                 <div>
                   <dt className="text-xs text-[#78716C]">면담 시간 (Office Hours)</dt>
                   <dd className="mt-0.5 text-[#44403C]">{profile.officeHours}</dd>
@@ -115,11 +121,15 @@ export default function Home() {
               <ul className="mt-6 space-y-6">
                 {profile.education.map((edu, idx) => (
                   <li key={idx} className="relative pl-4 border-l border-[#D8CEC0]">
-                    <span className="font-mono text-xs text-[#7A2E26]">
-                      {edu.period}
-                    </span>
+                    {edu.period && (
+                      <span className="font-mono text-xs text-[#7A2E26]">
+                        {edu.period}
+                      </span>
+                    )}
                     <p className="mt-1 font-medium text-[#1C1917]">{edu.degree}</p>
-                    <p className="text-sm text-[#57534E]">{edu.institution}</p>
+                    {edu.institution && (
+                      <p className="text-sm text-[#57534E]">{edu.institution}</p>
+                    )}
                     {edu.note && (
                       <p className="mt-1 text-xs leading-relaxed text-[#78716C]">
                         {edu.note}
@@ -224,9 +234,11 @@ export default function Home() {
                   <span className="font-mono text-xs font-semibold text-[#7A2E26]">
                     {course.code} · {course.level}
                   </span>
-                  <span className="rounded-full bg-[#F3EDE2] px-2.5 py-0.5 text-xs text-[#57534E]">
-                    {course.semester}
-                  </span>
+                  {course.semester && (
+                    <span className="rounded-full bg-[#F3EDE2] px-2.5 py-0.5 text-xs text-[#57534E]">
+                      {course.semester}
+                    </span>
+                  )}
                 </div>
                 <h3 className="mt-3 font-serif text-lg font-bold text-[#1C1917]">
                   {course.title}
@@ -284,7 +296,8 @@ export default function Home() {
               {profile.name} {profile.title} · {profile.labName}
             </p>
             <p className="mt-1 text-xs text-[#78716C]">
-              {profile.affiliation} ({profile.office}) · {profile.email}
+              {profile.affiliation}
+              {profile.office ? ` (${profile.office})` : ""} · {profile.email}
             </p>
           </div>
           <p className="text-xs text-[#78716C]">
