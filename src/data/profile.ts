@@ -55,11 +55,11 @@ export interface NewsItem {
  * 이 파일(src/data/profile.ts)의 내용만 수정하시면 사이트 전체에 바로 반영됩니다.
  */
 export const profile = {
-  name: "김지훈",
-  englishName: "Jihun Kim, Ph.D.",
+  name: "이재은",
+  englishName: "Jae eun Lee, Ph.D.",
   title: "교수",
-  affiliation: "한국대학교 경영대학 경영학과",
-  labName: "전략·혁신경영 연구실",
+  affiliation: "중부대학교 교양학부",
+  labName: "인공지능 커리어 AX 연구실",
   tagline: "불확실성의 시대, 기업의 지속가능한 경쟁우위와 조직 혁신의 메커니즘을 탐구합니다.",
   intro: [
     "한국대학교 경영학과에서 전략경영과 조직혁신을 연구하고 강의하고 있습니다. 급변하는 기술 환경과 글로벌 공급망 재편 속에서 기업이 어떻게 새로운 역량을 구축하고 지속가능한 성장을 이루는지 실증적으로 분석합니다.",
