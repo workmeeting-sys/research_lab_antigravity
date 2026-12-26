@@ -60,15 +60,16 @@ export const profile = {
   title: "교수",
   affiliation: "중부대학교 교양학부",
   labName: "인공지능 커리어 AX 연구실",
-  tagline: "불확실성의 시대, 기업의 지속가능한 경쟁우위와 조직 혁신의 메커니즘을 탐구합니다.",
+  tagline:
+    "AI 융합 진로 교육과 인간 중심의 설계, 데이터 기반 커리어 인사이트를 탐구합니다.",
   intro: [
-    "한국대학교 경영학과에서 전략경영과 조직혁신을 연구하고 강의하고 있습니다. 급변하는 기술 환경과 글로벌 공급망 재편 속에서 기업이 어떻게 새로운 역량을 구축하고 지속가능한 성장을 이루는지 실증적으로 분석합니다.",
-    "최근에는 AI 전환기 기업의 조직 학습, ESG 경영과 재무적 성과의 동태적 관계, 그리고 국내외 벤처·스타트업의 스케일업 전략에 집중하고 있습니다.",
+    "중부대학교 학생성장교양학부에서 AI 융합 진로 교육과 커리어 설계를 연구·강의하고 있습니다. 생성형 AI의 교육적 가능성과 함께 인지 부하, AI 과의존, 비판적 주체성 약화 등 잠재적 위험을 AI 영향평가(AIA) 관점에서 진단하고, 설계기반연구(DBR)를 통해 인간 중심(HITL) 교과목 설계원리를 개발합니다.",
+    "더불어 LDA·NMF 토픽 모델링 등 비정형 텍스트 분석으로 MZ세대의 퇴사·경력 인식을 탐색하고, 자전적 내러티브 탐구를 통해 대학 교수자와 공공기관 리더가 경력 전환 과정에서 겪는 정체성 재구성을 심층적으로 연구하고 있습니다.",
   ],
-  email: "professor@university.ac.kr",
-  office: "경영관 402호",
-  officeHours: "화 · 목 14:00 – 16:00 (사전 이메일 예약 권장)",
-  phone: "02-000-0000",
+  email: "jaeeunlee@joongbu.ac.kr",
+  office: "연구실 위치 (입력 예정)",
+  officeHours: "사전 이메일 예약 권장",
+  phone: "",
   links: {
     googleScholar: "https://scholar.google.com",
     orcid: "https://orcid.org",
@@ -76,211 +77,151 @@ export const profile = {
   },
   education: [
     {
-      period: "2014 – 2019",
-      degree: "경영학 박사 (전략경영 전공)",
-      institution: "서울대학교 대학원 경영학과",
-      note: "학위논문: 기술 불확실성 하에서의 기업 간 제휴 포트폴리오와 혁신 성과",
+      period: "입력 예정",
+      degree: "박사 학위 (전공 입력 예정)",
+      institution: "출신 대학교 입력 예정",
     },
     {
-      period: "2012 – 2014",
-      degree: "경영학 석사",
-      institution: "서울대학교 대학원 경영학과",
+      period: "입력 예정",
+      degree: "석사 학위 (2025년 석사학위논문 기반 후속 연구 수행)",
+      institution: "출신 대학교 입력 예정",
     },
-    {
-      period: "2006 – 2012",
-      degree: "경영학 학사",
-      institution: "한국대학교 경영대학",
-    },
-  ] satisfies EducationItem[],
+  ] as EducationItem[],
   career: [
     {
-      period: "2023 – 현재",
-      role: "부교수",
-      organization: "한국대학교 경영대학 경영학과",
-    },
-    {
-      period: "2019 – 2023",
+      period: "현재",
       role: "조교수",
-      organization: "한국대학교 경영대학 경영학과",
+      organization: "중부대학교 학생성장교양학부",
     },
     {
-      period: "2022 – 2023",
-      role: "방문교수 (Visiting Scholar)",
-      organization: "University of Michigan, Ross School of Business",
-    },
-    {
-      period: "2024 – 현재",
-      role: "편집위원 (Editorial Board)",
-      organization: "한국전략경영학회 『전략경영연구』",
+      period: "전임",
+      role: "기초 지방자치단체 초대 공공기관장",
+      organization: "지자체 산하 공공기관",
     },
   ] satisfies CareerItem[],
   researchAreas: [
     {
       number: "01",
-      title: "기술 혁신과 AI 전환 전략",
-      subtitle: "Technology Strategy & AI Transformation",
+      title: "AI 융합 진로 교육과 AI 영향평가(AIA)",
+      subtitle: "AI-Converged Career Education & AIA",
       description:
-        "생성형 AI와 디지털 기술의 도입이 기업의 의사결정 구조, 조직 경계, 그리고 혁신 성과에 미치는 영향을 산업별 패널 데이터와 텍스트 마이닝 기법으로 분석합니다.",
-      keywords: ["기술혁신", "AI 전환", "동태적 역량", "디지털 전략"],
-      activeProject: "한국연구재단 중견연구자지원사업 (2024–2027)",
+        "설계기반연구(DBR)와 CIPP 평가 모형을 통해 대학 진로 교과목에 AI를 통합할 때 나타나는 인지 부하·과의존 위험을 식별하고, TPACK 및 인간 개입(HITL) 스캐폴딩 기반 설계원리를 연구합니다.",
+      keywords: ["AI융합교육", "AI영향평가", "설계기반연구(DBR)", "HITL스캐폴딩"],
+      activeProject: "AI 활용 진로 교과목 설계원리 개발 및 적용 연구",
     },
     {
       number: "02",
-      title: "지속가능경영(ESG)과 기업가치",
-      subtitle: "Corporate Sustainability & Governance",
+      title: "데이터 기반 커리어·조직 인식 탐색",
+      subtitle: "Text Mining & HRD Strategy",
       description:
-        "환경·사회·지배구조(ESG) 활동이 단순한 규제 대응을 넘어 장기적 기업가치와 이해관계자 신뢰로 연결되는 조건과 지배구조의 조절 효과를 규명합니다.",
-      keywords: ["ESG 경영", "기업지배구조", "이해관계자 전략", "장기성과"],
-      activeProject: "국내 상장기업 ESG 공시 품질과 자본비용 실증 연구",
+        "유튜브 등 소셜미디어 비정형 텍스트를 수집해 LDA·NMF 토픽 모델링, 워드 클라우드, 키워드 네트워크 분석을 수행함으로써 MZ세대의 퇴사 인식과 조직 이탈 요인을 다층적으로 분석합니다.",
+      keywords: ["토픽모델링", "LDA·NMF", "MZ세대퇴사", "HRD전략"],
+      activeProject: "2025 중부대학교 학술연구비 지원 연구 수행",
     },
     {
       number: "03",
-      title: "벤처 생태계와 개방형 혁신",
-      subtitle: "Entrepreneurship & Open Innovation",
+      title: "내러티브 탐구와 경력 전환·정체성",
+      subtitle: "Narrative Inquiry & Identity Transformation",
       description:
-        "대기업과 스타트업 간의 CVC 투자, 전략적 제휴, M&A가 양측의 기술 탐색 및 활용 역량에 미치는 비대칭적 효과를 실증적으로 연구합니다.",
-      keywords: ["개방형 혁신", "CVC", "전략적 제휴", "스타트업 성장"],
+        "성찰일지, LMS 기록, 온라인 포스팅 등 현장 텍스트를 바탕으로 대학 교수자와 공공기관 초대 기관장이 겪는 역할 변화와 정체성 재구성 과정을 자전적 내러티브 탐구로 조명합니다.",
+      keywords: ["자전적내러티브", "경력전환", "정체성재구성", "공공리더십"],
     },
   ] satisfies ResearchArea[],
   publications: [
     {
-      id: "pub-2025-1",
-      year: 2025,
-      category: "SSCI/SCI",
-      title:
-        "Generative AI Adoption and Organizational Ambidexterity: Evidence from Longitudinal Patent and Job Posting Data",
-      authors: "Kim, J., & Park, S.",
-      journal: "Strategic Management Journal",
-      volumeInfo: "Vol. 46, No. 3, pp. 412–439",
-      doi: "https://doi.org/10.1002/smj.0000",
-      featured: true,
-      abstract:
-        "본 연구는 2018년부터 2024년까지의 기업별 채용 공고 및 특허 데이터를 결합하여, 생성형 AI 도입이 조직의 탐색(exploration)과 활용(exploitation) 역량의 균형에 미치는 영향을 실증 분석하였습니다. 분석 결과, 중간관리자의 자율성이 높은 기업일수록 AI 도입 이후 급진적 혁신 특허 비중이 유의하게 증가하는 것으로 나타났습니다.",
-    },
-    {
-      id: "pub-2024-1",
-      year: 2024,
-      category: "SSCI/SCI",
-      title:
-        "When Does ESG Disclosure Reduce Cost of Capital? The Moderating Role of Board Independence and Institutional Ownership",
-      authors: "Kim, J., Lee, H., & Cho, M.",
-      journal: "Journal of Business Ethics",
-      volumeInfo: "Vol. 191, pp. 205–224",
-      doi: "https://doi.org/10.1007/s10551-024-0000",
-      featured: true,
-      abstract:
-        "ESG 공시와 자본비용 간의 관계가 기업지배구조 특성에 따라 어떻게 달라지는지 아시아 주요국 상장기업 표본을 통해 검증하였습니다. 사외이사의 독립성과 장기 기관투자자 지분율이 높을수록 ESG 공시의 신뢰성이 제고되어 타인자본비용 하락 효과가 강화됨을 확인하였습니다.",
-    },
-    {
-      id: "pub-2024-2",
-      year: 2024,
+      id: "pub-2026-kshce",
+      year: 2026,
       category: "KCI",
       title:
-        "국내 대기업의 기업주도형 벤처캐피탈(CVC) 투자가 모기업의 기술 탐색 범위에 미치는 영향",
-      authors: "김지훈 · 이서연",
-      journal: "전략경영연구",
-      volumeInfo: "제27권 제2호, pp. 45–72",
+        "AI 영향평가 관점의 AI 활용 진로 교과목 설계원리 개발: 설계기반연구(DBR)를 통한 접근",
+      authors: "이재은",
+      journal: "홀리스틱융합교육연구",
+      volumeInfo: "제30권 제4호, pp. 151–183",
+      doi: "https://doi.org/10.35184/kshce.2026.30.4.151",
+      featured: true,
       abstract:
-        "일반지주회사 CVC 허용 이후 국내 대기업의 벤처투자 데이터를 바탕으로, CVC 투자가 모기업의 기존 핵심 기술 영역 외 신규 기술 탐색에 미치는 영향을 분석하였습니다. 전담 심사역의 독립적 의사결정 권한이 클수록 이질적 기술 영역으로의 확장이 촉진되었습니다.",
+        "설계기반연구(DBR)의 반복적 순환을 통해 대학 저학년 대상 진로 교과목에서 AI 활용 시 나타나는 인지 부하, AI 과의존, 무비판적 정보 수용, 과제 결과물 획일화 등의 잠재적 위험을 식별하고, AI 영향평가(AIA) 관점에서 5개의 설계 원리(인지부하 예방, 수업 목표와 평가의 정합성, 인간 중심성 보장, 비판적 주체성 확립, 선수지식 지원)와 인간 개입(HITL) 스캐폴딩 실천 전략을 개발하였습니다.",
     },
     {
-      id: "pub-2023-1",
-      year: 2023,
-      category: "SSCI/SCI",
-      title:
-        "Alliance Portfolio Diversity and Firm Resilience During Supply Chain Disruptions",
-      authors: "Kim, J.",
-      journal: "Research Policy",
-      volumeInfo: "Vol. 52, No. 7, 104812",
-      doi: "https://doi.org/10.1016/j.respol.2023.104812",
-      abstract:
-        "글로벌 공급망 충격 상황에서 기업의 전략적 제휴 포트폴리오 다양성이 영업성과 회복탄력성에 미치는 영향을 분석하였습니다. 지역적·기능적 다양성이 균형을 이룬 포트폴리오를 보유한 기업이 위기 이후 매출 회복 속도가 유의하게 빨랐습니다.",
-    },
-    {
-      id: "pub-2023-2",
-      year: 2023,
+      id: "pub-2026-jner",
+      year: 2026,
       category: "KCI",
-      title: "경영진의 ESG 보상 연계가 기업의 실질적 탄소배출 감축에 미치는 효과",
-      authors: "김지훈 · 최현우",
-      journal: "경영학연구",
-      volumeInfo: "제52권 제4호, pp. 889–916",
+      title:
+        "대학교 교수자의 AI 융합 진로 교과목 운영 경험에 대한 자전적 내러티브 탐구: CIPP 평가 모형을 통한 성찰적 재구성",
+      authors: "이재은",
+      journal: "내러티브와 교육연구",
+      volumeInfo: "제14권 제2호, pp. 37–65",
+      doi: "http://dx.doi.org/10.25051/jner.2026.14.2.002",
+      featured: true,
       abstract:
-        "임원 보상 체계에 ESG 지표를 반영한 국내 기업들을 대상으로, 단기적 평판 관리(그린워싱)와 실질적 탄소집약도 개선 여부를 비교 분석하였습니다. 장기 성과급 비중이 높은 보상 설계에서만 실질적 감축 효과가 관찰되었습니다.",
+        "2025년 1학기부터 2학기까지 기존 진로 교과목을 AI 융합 진로 교과목으로 전환·운영한 경험을 CIPP 평가 모형과 내러티브 탐구의 3차원적 공간(시간성·사회성·장소성)으로 재구성하였습니다. 상황(사명감)·투입(기대감)·과정(회의감)·산출(각성감) 단계에 걸친 ‘과욕 → 균열 → 전환’의 서사적 구조를 통해 TPACK 기반 도구 선정과 안전한 학습 환경으로의 수업 재설계 과정을 공유합니다.",
     },
     {
-      id: "wp-2025-1",
+      id: "pub-2025-kceba",
       year: 2025,
-      category: "Working Paper",
+      category: "KCI",
       title:
-        "Human-AI Collaboration in Strategic Decision Making: Field Experiment with SME Executives",
-      authors: "Kim, J., & Jung, Y.",
-      journal: "Under Review (Organization Science)",
+        "LDA와 NMF 토픽 모델링 기반의 MZ세대 퇴사 인식 탐색: 유튜브 퇴사 브이로그 웹 크롤링 데이터 분석을 중심으로",
+      authors: "이재은",
+      journal: "한국진로창업경영학회지",
+      volumeInfo: "제9권 제5호, pp. 209–227",
+      doi: "http://dx.doi.org/10.48206/kceba.2025.9.5.209",
+      featured: true,
       abstract:
-        "국내 중소·중견기업 경영진 180명을 대상으로 한 현장 실험을 통해, 전략적 의사결정 과정에서 AI 보조 도구의 프레이밍 방식이 의사결정 품질과 과신 편향 완화에 미치는 영향을 검증하고 있습니다.",
+        "유튜브 ‘퇴사 브이로그’ 상위 채널 댓글 35,501건을 수집하여 LDA와 NMF 토픽 모델링, 워드 클라우드, 키워드 네트워크 분석으로 MZ세대의 퇴사 인식을 탐색하였습니다. 분석 결과 퇴사는 ① 자기 주도적 전환과 성장 기회, ② 직무 스트레스·갈등에 대한 회피 전략, ③ 위계 중심 조직문화·괴롭힘 경험에 따른 결정으로 요약되며, 심리적 안전감과 정서·심리적 요인의 중요성 및 HRD·정책적 시사점을 제시합니다.",
+    },
+    {
+      id: "pub-2025-jner",
+      year: 2025,
+      category: "KCI",
+      title:
+        "기초 지방자치단체 초대 공공기관장 경험에 관한 자전적 내러티브 탐구: 임명과 퇴임 전후 정체성 변화를 중심으로",
+      authors: "이재은",
+      journal: "내러티브와 교육연구",
+      volumeInfo: "제13권 제2호, pp. 41–62",
+      doi: "http://dx.doi.org/10.25051/jner.2025.13.2.002",
+      abstract:
+        "지자체 공공기관 초대 기관장으로 약 4년간 재임하며 겪은 일 기반 정체성 변화를 성찰일지, 온라인 포스팅, SNS, 유관 기관장과의 대화, 일기 등 현장 텍스트를 통해 분석하였습니다. 경험은 ‘자기와 기관장 사이 – 기관장 되기 – 다시, 자기’의 3단계와 ‘대치(confronting) – 합치(integration) – 전치(transposition)’의 주제로 도출되었으며, 급격한 경력 전환을 겪는 초임 리더들에게 기초 자료를 제공합니다.",
     },
   ] satisfies Publication[],
   courses: [
     {
-      code: "BUS 301",
+      code: "교양",
       level: "학부",
-      title: "경영전략론 (Strategic Management)",
-      semester: "매년 1학기",
+      title: "AI 융합 진로 교과목",
+      semester: "개설 학기 (입력 예정)",
       description:
-        "산업구조 분석, 자원과 역량 기반 관점, 다각화 및 글로벌 전략의 핵심 이론을 학습하고, 국내외 기업 사례 토론을 통해 전략적 사고력을 기릅니다.",
-    },
-    {
-      code: "BUS 412",
-      level: "학부",
-      title: "기술혁신과 디지털 전환 전략",
-      semester: "매년 2학기",
-      description:
-        "플랫폼 비즈니스, AI 도입 전략, 개방형 혁신 생태계의 동학을 다루며, 팀 프로젝트를 통해 실제 기업의 디지털 전환 전략을 수립합니다.",
-    },
-    {
-      code: "MBA 605",
-      level: "대학원 (MBA/석박사)",
-      title: "Corporate Strategy & ESG Governance",
-      semester: "매년 1학기",
-      description:
-        "최고경영자 관점에서의 기업 포트폴리오 관리, M&A, 기업지배구조 및 지속가능경영 전략을 심층 케이스 스터디 중심으로 탐구합니다.",
-    },
-    {
-      code: "PHD 802",
-      level: "대학원 (MBA/석박사)",
-      title: "전략경영 실증연구 방법론 세미나",
-      semester: "매년 2학기",
-      description:
-        "최신 SSCI 저널 논문을 비평적으로 읽고, 패널 회귀분석·이중차분법(DID)·텍스트 분석 등 인과추론 기반의 연구 설계 역량을 배양합니다.",
+        "TPACK 기반 교수설계와 ‘검증–반박–성찰’ 중심의 인간 개입(HITL) 스캐폴딩을 적용하여, 학생들이 생성형 AI를 비판적·주체적으로 활용하며 진로를 탐색하도록 설계한 교과목입니다.",
     },
   ] satisfies Course[],
   news: [
     {
-      date: "2026. 11",
-      tag: "모집 안내",
-      title: "2027학년도 전기 경영학과 대학원(석사·박사과정) 연구실 신입생 모집",
-      summary:
-        "전략경영, AI 전환, ESG 분야의 실증연구에 관심 있는 대학원 진학 희망자를 모집합니다. 지원 전 이메일로 간단한 이력서와 연구 관심사를 보내주시기 바랍니다.",
-    },
-    {
-      date: "2026. 09",
+      date: "2026",
       tag: "논문 게재",
-      title: "Strategic Management Journal 논문 게재 확정",
+      title: "『홀리스틱융합교육연구』 논문 게재",
       summary:
-        "생성형 AI 도입과 조직의 양손잡이 역량에 관한 공저 논문이 Strategic Management Journal에 최종 게재 확정되었습니다.",
+        "「AI 영향평가 관점의 AI 활용 진로 교과목 설계원리 개발: 설계기반연구(DBR)를 통한 접근」(제30권 제4호)이 게재되었습니다.",
     },
     {
       date: "2026. 08",
-      tag: "학회 발표",
-      title: "Academy of Management (AOM) 연차학술대회 발표",
+      tag: "논문 게재",
+      title: "『내러티브와 교육연구』 논문 게재",
       summary:
-        "시카고에서 열린 2026 AOM 연차학술대회 STR 분과에서 중소기업 경영진 대상 인간-AI 협업 현장실험 연구를 발표하였습니다.",
+        "「대학교 교수자의 AI 융합 진로 교과목 운영 경험에 대한 자전적 내러티브 탐구: CIPP 평가 모형을 통한 성찰적 재구성」(제14권 제2호)이 게재되었습니다.",
     },
     {
-      date: "2026. 03",
-      tag: "연구실 소식",
-      title: "한국전략경영학회 춘계학술대회 최우수논문상 수상",
+      date: "2025. 09",
+      tag: "논문 게재",
+      title: "『한국진로창업경영학회지』 논문 게재",
       summary:
-        "국내 대기업 CVC 투자와 기술 탐색 범위에 관한 연구로 한국전략경영학회 최우수논문상을 수상하였습니다.",
+        "「LDA와 NMF 토픽 모델링 기반의 MZ세대 퇴사 인식 탐색」(제9권 제5호, 2025 중부대학교 학술연구비 지원)이 게재되었습니다.",
+    },
+    {
+      date: "2025. 08",
+      tag: "논문 게재",
+      title: "『내러티브와 교육연구』 논문 게재",
+      summary:
+        "「기초 지방자치단체 초대 공공기관장 경험에 관한 자전적 내러티브 탐구」(제13권 제2호)가 게재되었습니다.",
     },
   ] satisfies NewsItem[],
 };
